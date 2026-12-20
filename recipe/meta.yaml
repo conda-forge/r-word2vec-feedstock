@@ -4,7 +4,7 @@
 
 package:
   name: r-word2vec
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: f54ff6574e64ebe0ba18c22aff6bef5b52d1579196b80885fd3a32d12c34122b
 
 build:
-  number: 0
+  number: 1
 
   rpaths:
     - lib/R/lib/
